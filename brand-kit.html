@@ -2,11 +2,14 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Ladybird Ever After Brand Kit</title>
+  <title>Ladybird Ever After Brand Kit 2027</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
   <style>
+    @font-face { font-family: "Bree Serif"; src: url("fonts/BreeSerif.ttf"); }
+    @font-face { font-family: "Nunito"; font-weight: 200 1000; src: url("fonts/Nunito.ttf"); }
+    @font-face { font-family: "Ladybird Quill"; src: url("fonts/LadybirdQuill-Regular.woff2"); }
     :root {
       --green: #5B6239;
       --green-dk: #3A3F25;
@@ -122,13 +125,25 @@
     .shape .bar { height: 42px; background: var(--sage); margin-bottom: 8px; }
     .r16 { border-radius: 16px; }
     .r12 { border-radius: 12px; }
+    .paper { background-image: url("textures/grain-tile-440.png"); background-size: 220px 220px;  padding: 22px 24px 26px; min-height: 128px; }
+    .irish { font-family: "Ladybird Quill", "Bree Serif", serif; font-size: 33px; line-height: 1.06; }
+    .paper small { display: block; font-size: 11px; font-weight: 700; margin-top: 12px; }
+    .papers { display: grid; grid-template-columns: repeat(3, 1fr); margin-bottom: 14px; }
+    .where { width: 100%; border-collapse: collapse; font-size: 13px; background: #fff; }
+    .where td, .where th { text-align: left; padding: 8px 14px; border: 1px solid rgba(91,98,57,.12); vertical-align: top; }
+    .where th { font-family: "Bree Serif", serif; font-weight: 400; font-size: 15px; }
+    .alpha { font-family: "Ladybird Quill", "Bree Serif", serif; font-size: 41px; line-height: 1.12; }
+    .shot { width: 100%; display: block; }
+    .big { font-family: "Ladybird Quill", "Bree Serif", serif; font-size: 40px; line-height: 1.06; }
+    .never { background: var(--green); color: var(--cream); border-radius: 12px; padding: 16px 20px; margin: 12px 0; }
+    .never h3 { font-size: 20px; margin-bottom: 4px; } .never p { font-size: 13px; }
     .foot { margin-top: 16px; font-size: 11px; color: var(--stone); }
   </style>
 </head>
 <body>
   <section class="page cover">
     <img src="logos/02_Secondary_White_Long_No_Background.png" alt="Ladybird Ever After">
-    <p class="eyebrow">Brand Kit 2.0</p>
+    <p class="eyebrow">Brand Kit 2027</p>
     <h1>Green. Cream.<br>One <em>rose</em> moment.</h1>
     <p>The visual brand book for Ladybird Ever After. Click a file name to open it on GitHub.</p>
     <p class="repo"><a href="https://github.com/mcnallylaurence/BrandKit">github.com/mcnallylaurence/BrandKit</a></p>
@@ -257,9 +272,59 @@
   </section>
 
   <section class="page">
+    <p class="kicker">Voice and feel</p>
+    <h2>Built on escape.</h2>
+    <p class="lead">Somebody is at a kitchen table with a guest list and a quote for chair covers. Then, for a minute, they are on a hillside in Ireland and it is just the two of them. Everything we make gives couples that minute. Then it shows them we can get them there.</p>
+    <div class="cols">
+      <div class="box do"><p class="tag">Escape, first</p><p>"The two of you on a hillside, or a hundred people at dinner."</p></div>
+      <div class="box do"><p class="tag">Handled, last</p><p>"One USD contract. One point of contact."</p></div>
+    </div>
+    <div class="never"><h3>We never use the word "magical".</h3><p>Not in posts, captions, hashtags, ads, emails, or on the website. It tells people what to feel and shows them nothing. Say what was there.</p></div>
+    <table class="where">
+      <tr><th style="width:42%">Instead of</th><th>Write</th></tr>
+      <tr><td>A magical elopement on the cliffs</td><td>Two of you, one celebrant, and the wind off the Atlantic.</td></tr>
+      <tr><td>An enchanting castle wedding</td><td>A castle with the fire lit and your people at one long table.</td></tr>
+      <tr><td>Your fairytale starts here</td><td>Tell us the day you're imagining.</td></tr>
+      <tr><td>We curate unforgettable experiences</td><td>We find the right people, book them, and keep track of it all.</td></tr>
+    </table>
+    <table class="where" style="margin-top:12px">
+      <tr><th style="width:24%">It feels</th><th>In words and pictures</th></tr>
+      <tr><td><b>Away</b></td><td>Open land, water, a road with no one on it</td></tr>
+      <tr><td><b>Unhurried</b></td><td>Room around things. One thought on a slide</td></tr>
+      <tr><td><b>Warm</b></td><td>Firelight, wool coats, faces close together</td></tr>
+      <tr><td><b>A little wild</b></td><td>Wind in the veil, mud on the hem, weather left in</td></tr>
+      <tr><td><b>Real</b></td><td>Our couples, our places, real details</td></tr>
+    </table>
+    <p class="foot">Tone for every moment, and a checklist: <a href="https://github.com/mcnallylaurence/BrandKit/blob/main/usage/voice.md">usage/voice.md</a></p>
+  </section>
+
+  <section class="page">
+    <p class="kicker">Social</p>
+    <h2>One Irish headline. Plain type under it.</h2>
+    <p class="lead">Ladybird Quill is our own font, drawn with a slanted pen like the lettering on an Irish pub. It is for headlines on social, and nowhere else. Not the website, not the wordmark.</p>
+    <div class="type-row" style="padding:18px 22px 20px"><p class="alpha">ABCDEFGHIJKLMNOPQ<br>RSTUVWXYZ &amp; 0123456789<br>abcdefghijklmnopqrstuvwxyz</p></div>
+    <div class="type-row" style="padding:18px 22px 20px"><p class="big">They could have married anywhere, but they chose Ireland.</p></div>
+    <table class="where" style="margin:14px 0">
+      <tr><th style="width:34%">Ladybird Quill</th><th style="width:34%">Bree Serif</th><th>Nunito</th></tr>
+      <tr><td>Headlines, big numbers, the question on the last slide</td><td>Small headings, second lines, slide numbers, the web address</td><td>Anything people read</td></tr>
+    </table>
+    <div class="papers"><div class="paper" style="background-color:#F2EADF;color:#3A3F25"><p class="irish">A second round of guests.</p><small>Cream #F2EADF<br>Most slides</small></div><div class="paper" style="background-color:#5B6239;color:#F5F0EC"><p class="irish">Would you open the door?</p><small>Green #5B6239<br>Real couples cover, last slides</small></div><div class="paper" style="background-color:#DDA3A0;color:#3A3F25"><p class="irish">It started at a bar.</p><small>Pink #DDA3A0<br>Our story cover, one slide inside</small></div></div>
+    <p class="lead" style="margin-bottom:0">Flat paper with grain on top, and one ink on each. No shadows, fabric backgrounds, squiggles, or little square tags. Nothing goes over a photo. Never set a headline in all capitals.</p>
+    <p class="foot">Rules: <a href="https://github.com/mcnallylaurence/BrandKit/blob/main/social/README.md">social/README.md</a> · For bots: <a href="https://github.com/mcnallylaurence/BrandKit/blob/main/social/rules.json">social/rules.json</a> · Fonts: <a href="https://github.com/mcnallylaurence/BrandKit/tree/main/fonts">fonts/</a></p>
+  </section>
+
+  <section class="page">
+    <p class="kicker">Carousels</p>
+    <h2>Four templates. Change the words and the photos.</h2>
+    <p class="lead">Each one is a single HTML file with the fonts and colors built in. Each has its own cover color, so the profile stays varied. The shamrock is on the first and last slides. The last slide is always green, with the web address and the slogan.</p>
+    <img class="shot" src="templates/preview.jpg" alt="The four Ladybird carousel templates, slide by slide" style="border-radius:12px">
+    <p class="foot">How to use them: <a href="https://github.com/mcnallylaurence/BrandKit/blob/main/templates/README.md">templates/README.md</a> · Templates: <a href="https://github.com/mcnallylaurence/BrandKit/tree/main/templates">templates/</a></p>
+  </section>
+
+  <section class="page">
     <p class="kicker">Voice, shape, rules</p>
     <h2>A trusted friend who has actually done this.</h2>
-    <p class="lead">Warm, expert, calm. Write like Yasmeen or Laurence. Not like a corporation. Not like a fairytale.</p>
+    <p class="lead">Warm, clear, calm, and a little playful. Write like Yasmeen or Laurence would say it out loud. Not like a corporation.</p>
     <div class="cols">
       <div class="box do"><p class="tag">Say this</p><p>We handle the stress. You get the joy. One USD contract. You never send money to Ireland.</p></div>
       <div class="box dont"><p class="tag">Not this</p><p>Curate your perfect enchanted Emerald Isle wedding experience.</p></div>
@@ -275,8 +340,8 @@
       <div class="shape"><div class="bar" style="border-radius:0"></div>Full-bleed heroes · 0</div>
     </div>
     <div class="cols" style="margin-top:12px">
-      <div class="box do"><p class="tag">Do</p><p>Green on cream. Bree + Nunito. Real couple photos. The green shamrock on light.</p></div>
-      <div class="box dont"><p class="tag">Don't</p><p>Gold #B8964E. Playfair. Alice. Recoleta Alt. Stock photos. Em dashes. Ladybird Lite.</p></div>
+      <div class="box do"><p class="tag">Do</p><p>Green on cream. Bree + Nunito. Ladybird Quill for social headlines. Real couple photos. The green shamrock on light.</p></div>
+      <div class="box dont"><p class="tag">Don't</p><p>Gold #B8964E. Playfair. Alice. Recoleta Alt. Stock photos. Em dashes. The word "magical". Ladybird Lite.</p></div>
     </div>
     <p class="foot">
       Voice: <a href="https://github.com/mcnallylaurence/BrandKit/blob/main/usage/voice.md">usage/voice.md</a>

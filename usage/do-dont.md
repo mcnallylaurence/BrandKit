@@ -10,7 +10,19 @@ Don't use the retired gold `#B8964E`, dusty blue, lavender, or more than one acc
 
 Do use Bree Serif for headings and Nunito for body, buttons, and nav.
 
-Don't load Playfair Display, Alice, or Recoleta Alt.
+Don't load Playfair Display, Alice, or Recoleta Alt. Don't put Ladybird Quill on the website.
+
+## Social
+
+Do use Ladybird Quill for headlines, big numbers, and last-slide questions.
+
+Don't use it for anything people sit and read. Don't set it in all capitals.
+
+Do keep slides to cream, green, and pink paper with grain.
+
+Don't use fabric backgrounds, squiggles, little square tags, or light green backgrounds.
+
+Don't put color, tint, or grain over a photo.
 
 ## Logos
 
@@ -26,7 +38,11 @@ Don't mix sharp photos with rounded cards on the same page. Don't make buttons i
 
 ## Copy
 
+Do take people somewhere first. Then show them it is handled.
+
 Do write like Yasmeen or Laurence would say it out loud.
+
+Don't ever use the word "magical".
 
 Don't use em dashes, fairytale language, Irish slang, or corporate filler.
 

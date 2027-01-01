@@ -8,6 +8,16 @@ Real weddings. Real venues. Real Ireland.
 - Natural light, landscape, stone, weather, and quiet moments
 - Faces when we have consent. Details when we don't
 
+## Photos that feel like an escape
+
+The best ones make someone stop and wish they were there.
+
+- Two people, small, in a lot of land or sky
+- Weather left in: mist, wind in the veil, wet stone
+- People busy with each other, not with the camera
+- Firelight, candles, a full table, a small room
+- A place that could only be Ireland
+
 ## What to avoid
 
 - Generic stock

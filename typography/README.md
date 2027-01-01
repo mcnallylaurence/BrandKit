@@ -1,5 +1,19 @@
 # Typography
 
+## Social
+
+| Font | Use it for | Files |
+|------|------------|-------|
+| Ladybird Quill | Headlines, big numbers, last-slide questions | [`fonts/LadybirdQuill-Regular.ttf`](../fonts/LadybirdQuill-Regular.ttf), `.woff2` for HTML |
+| Bree Serif | Small headings, second lines, slide numbers | [`fonts/BreeSerif.ttf`](../fonts/BreeSerif.ttf) |
+| Nunito | Anything people read | [`fonts/Nunito.ttf`](../fonts/Nunito.ttf) |
+
+Ladybird Quill is drawn with a slanted pen, like the lettering on an Irish pub. The small "a" is always the round Irish one. Keep headlines to two or three short lines, and never set one in all capitals.
+
+To use the fonts in Canva or DaVinci Resolve, install or upload the `.ttf` files. More in [social/README.md](../social/README.md).
+
+Do not load Ladybird Quill on the website.
+
 ## Web fonts
 
 Load only these, from Google Fonts, before any page CSS:
@@ -29,7 +43,7 @@ The "Ladybird Ever After" wordmark is a script lockup in the logo files. Do not 
 - Playfair Display
 - Alice
 - Georgia, Times, or any other stand-in serif
-- A second script next to the wordmark
+- A second script next to the wordmark. Ladybird Quill is for headlines, never beside or in place of the wordmark
 
 ## Scale
 

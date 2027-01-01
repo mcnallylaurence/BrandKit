@@ -4,3 +4,8 @@ Thumbs.db
 *.env.*
 .idea/
 .vscode/
+
+# Finished posts hold real couples and their photos. This repo is public, so they stay out.
+posts/
+__pycache__/
+png/

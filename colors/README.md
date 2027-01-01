@@ -28,7 +28,19 @@ Legacy aliases, for older CSS only:
 | `--gold` | `#DDA3A0` | Same as rose. Do not treat this as gold |
 | `--gold-lt` | `#DDA3A0` | Same as rose |
 
-## How to use them
+## Paper colors, for social
+
+Flat color with grain on top. Not for the website.
+
+| Token | Hex | Ink on it | Where |
+|-------|-----|-----------|-------|
+| `--paper` | `#F2EADF` | `#3A3F25` | Most slides |
+| `--green` | `#5B6239` | `#F5F0EC` | The Real couples cover, the surprising fact, every last slide |
+| `--rose` | `#DDA3A0` | `#3A3F25` | The Our story cover, one slide inside a post |
+
+Every detail is in [social/README.md](../social/README.md).
+
+## How to use them on the website and in documents
 
 **Do**
 
@@ -59,7 +71,7 @@ Legacy aliases, for older CSS only:
 
 ## Retired
 
-These are not Brand Kit 2.0. Do not bring them back.
+These are not in the brand kit. Do not bring them back.
 
 - Gold `#B8964E`
 - Light gold `#D4AF71`

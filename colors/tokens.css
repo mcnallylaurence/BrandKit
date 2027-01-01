@@ -11,6 +11,8 @@
   --rose: #DDA3A0;
   --blush: #F5E3E0;
   --brass: #B08D5C;
+  /* cream paper, for social only */
+  --paper: #F2EADF;
   --gold: #DDA3A0;
   --gold-lt: #DDA3A0;
   --radius: 16px;
@@ -19,4 +21,6 @@
   --pad-y: clamp(3.5rem, 7vw, 6rem);
   --font-display: "Bree Serif", serif;
   --font-body: "Nunito", sans-serif;
+  /* social headlines only */
+  --font-irish: "Ladybird Quill", "Bree Serif", serif;
 }

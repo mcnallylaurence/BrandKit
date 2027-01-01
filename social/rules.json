@@ -1,0 +1,128 @@
+{
+  "name": "Ladybird social rules",
+  "version": "2027.1",
+  "appliesTo": [
+    "social"
+  ],
+  "doesNotApplyTo": [
+    "website"
+  ],
+  "idea": "Escapism. Take them somewhere first, then show it is handled.",
+  "slogan": "The Ireland wedding specialists for American couples.",
+  "web": "ladybirdeverafter.com",
+  "voice": {
+    "guide": "usage/voice.md",
+    "soundsLike": "A trusted friend who has actually done this. Warm, clear, calm, slightly playful, honest.",
+    "opensWith": "A place, a question, or a surprise",
+    "endsWith": "An invitation, not a push",
+    "neverUse": [
+      "magical",
+      "magic",
+      "magically",
+      "fairytale",
+      "fairy tale",
+      "enchanted",
+      "enchanting",
+      "bespoke",
+      "curate",
+      "curated",
+      "curating",
+      "artisan",
+      "leverage",
+      "synergize",
+      "craic",
+      "top of the morning",
+      "click here"
+    ],
+    "punctuation": "No em dashes or en dashes",
+    "reviews": "Never edit a couple's words. If a review says magical, quote a different line."
+  },
+  "fonts": {
+    "headline": {
+      "family": "Ladybird Quill",
+      "file": "fonts/LadybirdQuill-Regular.ttf",
+      "web": "fonts/LadybirdQuill-Regular.woff2",
+      "use": "Headlines, big numbers, last-slide questions. Never all capitals"
+    },
+    "heading": {
+      "family": "Bree Serif",
+      "file": "fonts/BreeSerif.ttf",
+      "use": "Small headings, the line under a statement, slide numbers, web address"
+    },
+    "text": {
+      "family": "Nunito",
+      "file": "fonts/Nunito.ttf",
+      "use": "Anything people read"
+    }
+  },
+  "papers": {
+    "cream": {
+      "hex": "#F2EADF",
+      "ink": "#3A3F25",
+      "use": "Most slides"
+    },
+    "green": {
+      "hex": "#5B6239",
+      "ink": "#F5F0EC",
+      "use": "Real couples cover, surprising fact, every last slide"
+    },
+    "pink": {
+      "hex": "#DDA3A0",
+      "ink": "#3A3F25",
+      "use": "Our story cover, one slide inside a post"
+    }
+  },
+  "grain": {
+    "file": "textures/grain-1080x1350.png",
+    "rule": "On every flat paper. Never on a photo."
+  },
+  "photos": "Real couples and real places. No color, tint or texture over a photo.",
+  "shamrock": {
+    "where": "Top right, first and last slide only",
+    "files": {
+      "on a calm or dark photo": "logos/01_Primary_White_Shamrock_No_Background.png",
+      "on a busy photo": "logos/01.1_Green_Shamrock_White_Background.png"
+    }
+  },
+  "carousels": {
+    "size": [
+      1080,
+      1350
+    ],
+    "guide": "templates/README.md",
+    "fields": "templates/fields.json",
+    "check": "python3 templates/export.py posts/your-post/your-post.html",
+    "templates": {
+      "traditions": {
+        "file": "templates/carousel-traditions.html",
+        "slides": 7,
+        "cover": "cream"
+      },
+      "explained": {
+        "file": "templates/carousel-explained.html",
+        "slides": 7,
+        "cover": "cream"
+      },
+      "couples": {
+        "file": "templates/carousel-couples.html",
+        "slides": 8,
+        "cover": "green"
+      },
+      "story": {
+        "file": "templates/carousel-story.html",
+        "slides": 7,
+        "cover": "pink"
+      }
+    },
+    "format": "One self-contained HTML file per carousel. Fonts, colors and paper are built in. Edit the HTML, never a picture of it."
+  },
+  "never": [
+    "fabric backgrounds",
+    "squiggles",
+    "square tags",
+    "lines between things",
+    "light green backgrounds",
+    "shadows behind letters",
+    "a retyped wordmark"
+  ]
+}

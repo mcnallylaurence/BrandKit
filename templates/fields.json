@@ -1,0 +1,399 @@
+{
+ "size": [
+  1080,
+  1350
+ ],
+ "note": "One HTML file per carousel. Find a slide by data-slide and its text by data-field. \"letters\" is the most to use, spaces included. Shorter is better. Leave anything marked \"keep\" as it is.",
+ "templates": {
+  "traditions": {
+   "file": "templates/carousel-traditions.html",
+   "example": "templates/examples/carousel-traditions.html",
+   "name": "Irish traditions",
+   "use": "One Irish tradition and the story behind it.",
+   "coverColor": "cream",
+   "slides": [
+    {
+     "slide": 1,
+     "name": "cover",
+     "color": "cream",
+     "text": {
+      "headline": { "letters": 44, "put": "Your hook, in six to ten words" },
+      "series": { "keep": "Irish wedding traditions" }
+     },
+     "photos": {
+      "1": "1080 x 921"
+     }
+    },
+    {
+     "slide": 2,
+     "name": "set-the-scene",
+     "color": "cream",
+     "text": {
+      "headline": { "letters": 44, "put": "Set it up in two short lines." },
+      "text": { "letters": 95, "put": "One or two lines more. Who, where, and why it’s worth swiping for." }
+     },
+     "photos": {
+      "1": "990 x 660"
+     }
+    },
+    {
+     "slide": 3,
+     "name": "labelled-photo",
+     "color": "cream",
+     "text": {
+      "label-1": { "letters": 18, "put": "Part one" },
+      "label-1-text": { "letters": 50, "put": "What it is, in a few plain words." },
+      "label-2": { "letters": 18, "put": "Part two" },
+      "label-2-text": { "letters": 50, "put": "What it is, in a few plain words." },
+      "label-3": { "letters": 18, "put": "Part three" },
+      "label-3-text": { "letters": 50, "put": "What it is, in a few plain words." },
+      "headline": { "letters": 36, "put": "Sum up the photo in two lines." }
+     },
+     "photos": {
+      "1": "495 x 743"
+     }
+    },
+    {
+     "slide": 4,
+     "name": "what-happens",
+     "color": "pink",
+     "text": {
+      "headline": { "letters": 34, "put": "What happens" },
+      "step-1-mark": { "letters": 2, "put": "1" },
+      "step-1": { "letters": 28, "put": "This happens first" },
+      "step-1-text": { "letters": 75, "put": "One or two lines. What people see, hear or do." },
+      "step-2-mark": { "letters": 2, "put": "2" },
+      "step-2": { "letters": 28, "put": "Then this" },
+      "step-2-text": { "letters": 75, "put": "One or two lines. What people see, hear or do." },
+      "step-3-mark": { "letters": 2, "put": "3" },
+      "step-3": { "letters": 28, "put": "And it ends like this" },
+      "step-3-text": { "letters": 75, "put": "One or two lines. What people see, hear or do." }
+     }
+    },
+    {
+     "slide": 5,
+     "name": "the-details",
+     "color": "cream",
+     "text": {
+      "headline": { "letters": 18, "put": "The details" },
+      "paragraph-1": { "letters": 175, "put": "Paragraph one: how it began. About thirty words. Say who, where and when, and start with the most interesting part. Short sentences are easier to read on a phone." },
+      "paragraph-2": { "letters": 175, "put": "Paragraph two: what happened next. About thirty words. This is where people learn something they didn’t know. Add one detail they’ll want to tell somebody." },
+      "paragraph-3": { "letters": 175, "put": "Paragraph three: why it matters. About thirty words. Finish the thought, so this slide makes sense to someone who only reads this one and saves it." },
+      "paragraph-4": { "letters": 60, "put": "One short line to finish, if you need it." }
+     }
+    },
+    {
+     "slide": 6,
+     "name": "surprising-fact",
+     "color": "green",
+     "text": {
+      "headline": { "letters": 60, "put": "The strange or surprising bit. Save your best for here." },
+      "text": { "letters": 90, "put": "Then the other half of it, or what it was meant to do." }
+     }
+    },
+    {
+     "slide": 7,
+     "name": "wrap-up",
+     "color": "green",
+     "text": {
+      "headline": { "letters": 45, "put": "Ask them one easy question." },
+      "text": { "letters": 100, "put": "Tell them what to do next: comment, tag a friend, or save it for later." },
+      "web": { "keep": "ladybirdeverafter.com" },
+      "slogan": { "keep": "The Ireland wedding specialists for American couples." }
+     }
+    }
+   ]
+  },
+  "explained": {
+   "file": "templates/carousel-explained.html",
+   "example": "templates/examples/carousel-explained.html",
+   "name": "Irish weddings, explained",
+   "use": "One real question couples ask, answered.",
+   "coverColor": "cream",
+   "slides": [
+    {
+     "slide": 1,
+     "name": "cover",
+     "color": "cream",
+     "text": {
+      "headline": { "letters": 44, "put": "Your question, in six to ten words" },
+      "series": { "keep": "Irish weddings, explained" }
+     },
+     "photos": {
+      "1": "1080 x 921"
+     }
+    },
+    {
+     "slide": 2,
+     "name": "set-the-scene",
+     "color": "cream",
+     "text": {
+      "headline": { "letters": 44, "put": "Set it up in two short lines." },
+      "text": { "letters": 95, "put": "One or two lines more. Who, where, and why it’s worth swiping for." }
+     },
+     "photos": {
+      "1": "990 x 660"
+     }
+    },
+    {
+     "slide": 3,
+     "name": "labelled-photo",
+     "color": "cream",
+     "text": {
+      "label-1": { "letters": 18, "put": "Part one" },
+      "label-1-text": { "letters": 50, "put": "What it is, in a few plain words." },
+      "label-2": { "letters": 18, "put": "Part two" },
+      "label-2-text": { "letters": 50, "put": "What it is, in a few plain words." },
+      "label-3": { "letters": 18, "put": "Part three" },
+      "label-3-text": { "letters": 50, "put": "What it is, in a few plain words." },
+      "headline": { "letters": 36, "put": "Sum up the photo in two lines." }
+     },
+     "photos": {
+      "1": "495 x 743"
+     }
+    },
+    {
+     "slide": 4,
+     "name": "what-happens",
+     "color": "pink",
+     "text": {
+      "headline": { "letters": 18, "put": "How it goes" },
+      "step-1-mark": { "letters": 5, "put": "9pm" },
+      "step-1": { "letters": 28, "put": "This happens first" },
+      "step-1-text": { "letters": 45, "put": "One line on it." },
+      "step-2-mark": { "letters": 5, "put": "11pm" },
+      "step-2": { "letters": 28, "put": "Then this" },
+      "step-2-text": { "letters": 45, "put": "One line on it." },
+      "step-3-mark": { "letters": 5, "put": "2am" },
+      "step-3": { "letters": 28, "put": "And it ends like this" },
+      "step-3-text": { "letters": 45, "put": "One line on it." },
+      "note": { "letters": 60, "put": "A short note, if the times can vary." }
+     }
+    },
+    {
+     "slide": 5,
+     "name": "the-details",
+     "color": "cream",
+     "text": {
+      "headline": { "letters": 18, "put": "The details" },
+      "paragraph-1": { "letters": 175, "put": "Paragraph one: how it began. About thirty words. Say who, where and when, and start with the most interesting part. Short sentences are easier to read on a phone." },
+      "paragraph-2": { "letters": 175, "put": "Paragraph two: what happened next. About thirty words. This is where people learn something they didn’t know. Add one detail they’ll want to tell somebody." },
+      "paragraph-3": { "letters": 175, "put": "Paragraph three: why it matters. About thirty words. Finish the thought, so this slide makes sense to someone who only reads this one and saves it." },
+      "paragraph-4": { "letters": 60, "put": "One short line to finish, if you need it." }
+     }
+    },
+    {
+     "slide": 6,
+     "name": "surprising-fact",
+     "color": "green",
+     "text": {
+      "headline": { "letters": 60, "put": "The strange or surprising bit. Save your best for here." },
+      "text": { "letters": 90, "put": "Then the other half of it, or what it was meant to do." }
+     }
+    },
+    {
+     "slide": 7,
+     "name": "wrap-up",
+     "color": "green",
+     "text": {
+      "headline": { "letters": 45, "put": "Ask them one easy question." },
+      "text": { "letters": 100, "put": "Tell them what to do next: comment, tag a friend, or save it for later." },
+      "web": { "keep": "ladybirdeverafter.com" },
+      "slogan": { "keep": "The Ireland wedding specialists for American couples." }
+     }
+    }
+   ]
+  },
+  "couples": {
+   "file": "templates/carousel-couples.html",
+   "example": "templates/examples/carousel-couples.html",
+   "name": "Real couples",
+   "use": "A real Ladybird couple, mostly in photos, with their own words.",
+   "coverColor": "green",
+   "slides": [
+    {
+     "slide": 1,
+     "name": "cover",
+     "color": "green",
+     "text": {
+      "headline": { "letters": 44, "put": "Your hook, in six to ten words" },
+      "series": { "keep": "Real Ladybird couples" }
+     },
+     "photos": {
+      "1": "1080 x 921"
+     }
+    },
+    {
+     "slide": 2,
+     "name": "set-the-scene",
+     "color": "cream",
+     "text": {
+      "headline": { "letters": 44, "put": "Set it up in two short lines." },
+      "text": { "letters": 95, "put": "One or two lines more. Who, where, and why it’s worth swiping for." }
+     },
+     "photos": {
+      "1": "990 x 660"
+     }
+    },
+    {
+     "slide": 3,
+     "name": "two-tall-photos",
+     "color": "cream",
+     "text": {
+      "headline": { "letters": 46, "put": "What they did their own way." }
+     },
+     "photos": {
+      "1": "480 x 810",
+      "2": "480 x 810"
+     }
+    },
+    {
+     "slide": 4,
+     "name": "two-wide-photos",
+     "color": "cream",
+     "photos": {
+      "1": "990 x 540",
+      "2": "990 x 540"
+     }
+    },
+    {
+     "slide": 5,
+     "name": "one-tall-two-small",
+     "color": "cream",
+     "photos": {
+      "1": "600 x 1110",
+      "2": "360 x 540",
+      "3": "360 x 540"
+     }
+    },
+    {
+     "slide": 6,
+     "name": "the-details",
+     "color": "cream",
+     "text": {
+      "headline": { "letters": 18, "put": "The details" },
+      "paragraph-1": { "letters": 175, "put": "Paragraph one: how it began. About thirty words. Say who, where and when, and start with the most interesting part. Short sentences are easier to read on a phone." },
+      "paragraph-2": { "letters": 175, "put": "Paragraph two: what happened next. About thirty words. This is where people learn something they didn’t know. Add one detail they’ll want to tell somebody." },
+      "paragraph-3": { "letters": 175, "put": "Paragraph three: why it matters. About thirty words. Finish the thought, so this slide makes sense to someone who only reads this one and saves it." },
+      "paragraph-4": { "letters": 60, "put": "One short line to finish, if you need it." }
+     }
+    },
+    {
+     "slide": 7,
+     "name": "one-wide-two-small",
+     "color": "cream",
+     "photos": {
+      "1": "990 x 555",
+      "2": "480 x 525",
+      "3": "480 x 525"
+     }
+    },
+    {
+     "slide": 8,
+     "name": "wrap-up",
+     "color": "green",
+     "text": {
+      "headline": { "letters": 45, "put": "Ask them one easy question." },
+      "text": { "letters": 100, "put": "Tell them what to do next: comment, tag a friend, or save it for later." },
+      "web": { "keep": "ladybirdeverafter.com" },
+      "slogan": { "keep": "The Ireland wedding specialists for American couples." }
+     }
+    }
+   ]
+  },
+  "story": {
+   "file": "templates/carousel-story.html",
+   "example": "templates/examples/carousel-story.html",
+   "name": "Our story",
+   "use": "How Ladybird started, or one fun fact about us.",
+   "coverColor": "pink",
+   "slides": [
+    {
+     "slide": 1,
+     "name": "cover",
+     "color": "pink",
+     "text": {
+      "headline": { "letters": 44, "put": "Your hook, in six to ten words" },
+      "series": { "keep": "Our story" }
+     },
+     "photos": {
+      "1": "1080 x 921"
+     }
+    },
+    {
+     "slide": 2,
+     "name": "set-the-scene",
+     "color": "cream",
+     "text": {
+      "headline": { "letters": 44, "put": "Set it up in two short lines." },
+      "text": { "letters": 95, "put": "One or two lines more. Who, where, and why it’s worth swiping for." }
+     },
+     "photos": {
+      "1": "990 x 660"
+     }
+    },
+    {
+     "slide": 3,
+     "name": "surprising-fact",
+     "color": "pink",
+     "text": {
+      "headline": { "letters": 60, "put": "The strange or surprising bit. Save your best for here." },
+      "text": { "letters": 90, "put": "Then the other half of it, or what it was meant to do." }
+     }
+    },
+    {
+     "slide": 4,
+     "name": "what-happens",
+     "color": "cream",
+     "text": {
+      "headline": { "letters": 34, "put": "What happens" },
+      "step-1-mark": { "letters": 2, "put": "1" },
+      "step-1": { "letters": 28, "put": "This happens first" },
+      "step-1-text": { "letters": 75, "put": "One or two lines. What people see, hear or do." },
+      "step-2-mark": { "letters": 2, "put": "2" },
+      "step-2": { "letters": 28, "put": "Then this" },
+      "step-2-text": { "letters": 75, "put": "One or two lines. What people see, hear or do." },
+      "step-3-mark": { "letters": 2, "put": "3" },
+      "step-3": { "letters": 28, "put": "And it ends like this" },
+      "step-3-text": { "letters": 75, "put": "One or two lines. What people see, hear or do." }
+     }
+    },
+    {
+     "slide": 5,
+     "name": "the-details",
+     "color": "cream",
+     "text": {
+      "headline": { "letters": 18, "put": "The details" },
+      "paragraph-1": { "letters": 175, "put": "Paragraph one: how it began. About thirty words. Say who, where and when, and start with the most interesting part. Short sentences are easier to read on a phone." },
+      "paragraph-2": { "letters": 175, "put": "Paragraph two: what happened next. About thirty words. This is where people learn something they didn’t know. Add one detail they’ll want to tell somebody." },
+      "paragraph-3": { "letters": 175, "put": "Paragraph three: why it matters. About thirty words. Finish the thought, so this slide makes sense to someone who only reads this one and saves it." },
+      "paragraph-4": { "letters": 60, "put": "One short line to finish, if you need it." }
+     }
+    },
+    {
+     "slide": 6,
+     "name": "one-number",
+     "color": "cream",
+     "text": {
+      "number": { "letters": 5, "put": "00" },
+      "text": { "letters": 48, "put": "What the number means, in one line" }
+     },
+     "photos": {
+      "1": "990 x 660"
+     }
+    },
+    {
+     "slide": 7,
+     "name": "wrap-up",
+     "color": "green",
+     "text": {
+      "headline": { "letters": 45, "put": "Ask them one easy question." },
+      "text": { "letters": 100, "put": "Tell them what to do next: comment, tag a friend, or save it for later." },
+      "web": { "keep": "ladybirdeverafter.com" },
+      "slogan": { "keep": "The Ireland wedding specialists for American couples." }
+     }
+    }
+   ]
+  }
+ }
+}
