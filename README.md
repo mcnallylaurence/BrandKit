@@ -12,6 +12,7 @@ This is not the website. Stay inside these rules. Do not invent colors, fonts, o
 |----------------|------|
 | Anything with words in it | [usage/voice.md](usage/voice.md). What we sound like, and how it should feel |
 | A carousel | [templates/README.md](templates/README.md). Four HTML templates with the fonts and colors built in, and how to fill them in |
+| A video | [video/README.md](video/README.md). Twelve graphics to lay over footage: titles, lists, place names, chapters, end cards |
 | Anything else for social | [social/README.md](social/README.md) |
 | A page, email, or document | The rest of this file |
 | A bot or pipeline | [AGENTS.md](AGENTS.md), then [social/rules.json](social/rules.json) |
@@ -21,6 +22,7 @@ This is not the website. Stay inside these rules. Do not invent colors, fonts, o
 - **A clear idea behind the voice: escape.** And one word nobody at Ladybird uses: magical. See [usage/voice.md](usage/voice.md).
 - **Ladybird Quill**, our own Irish font, for social headlines. Not on the website.
 - **Four carousel templates**, each one HTML file with the fonts and colors built in: Irish traditions, Irish weddings explained, real couples, and our story.
+- **Twelve video graphics** that match the carousels, for Reels, TikTok, Shorts, and YouTube. See [video/README.md](video/README.md).
 - **Three papers** with grain for social: cream, green, and pink. The website palette has not changed.
 - **One slogan** under the web address on last slides and end cards: "The Ireland wedding specialists for American couples."
 

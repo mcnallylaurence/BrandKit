@@ -40,4 +40,6 @@ Headlines are two or three short lines. Never set a headline in all capitals. Th
 - A retyped wordmark
 - Em dashes or en dashes
 
-Templates for video graphics are not in this repo yet.
+## Video
+
+Titles, lists, place names, chapters, and end cards for Reels, TikTok, Shorts, and YouTube are in [`video/`](../video/). Same paper, same fonts.

@@ -1,0 +1,81 @@
+<!doctype html>
+<!-- Spoken captions for a whole vertical video, on one see-through layer.
+     Fields: LINES_JSON (list of {t: start seconds, end: seconds, text: "..."}), DURATION.
+     The only letters with anything behind them, because they sit on the video and not on paper: a soft dark glow, no offset. -->
+<html lang="en" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+{{LEA_CSS}}
+      .cap { position: absolute; left: 60px; right: 60px; top: 1380px; text-align: center; opacity: 0; font-size: 96px; line-height: 1.02; color: #F5F0EC;
+        text-shadow: 0 0 10px rgba(38, 43, 27, 0.75), 0 2px 26px rgba(38, 43, 27, 0.65); }
+      .cap span { display: inline-block; transform: translateY(-50%); }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="captions" data-start="0" data-duration="{{DURATION}}" data-width="1080" data-height="1920" data-fps="30">
+      <div id="scene" class="clip" data-start="0" data-duration="{{DURATION}}" data-track-index="0">
+        <div id="caps"></div>
+      </div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      // Sets type as big as its paper allows, from the font's own letter widths, so nothing waits on a font.
+      const SW = {"quill":{"0":546,"1":290,"2":515,"3":492,"4":514,"5":506,"6":544,"7":548,"8":543,"9":533,"a":614,"b":586,"c":470,"d":570,"e":521,"f":453,"g":544,"h":582,"i":304,"j":350,"k":556,"l":302,"m":835,"n":634,"o":576,"p":604,"q":588,"r":466,"s":487,"t":490,"u":634,"v":502,"w":756,"x":512,"y":599,"z":490,"A":736,"B":624,"C":642,"D":742,"E":609,"F":618,"G":704,"H":718,"I":282,"J":412,"K":708,"L":560,"M":972,"N":756,"O":776,"P":632,"Q":836,"R":754,"S":578,"T":690,"U":716,"V":746,"W":1072,"X":699,"Y":649,"Z":664,"!":221,"\"":290,"#":515,"$":482,"%":744,"&":736,"'":156,"(":266,")":266,"*":408,"+":488,",":204,"-":286,".":205,"/":374,":":217,";":220,"<":488,"=":488,">":488,"?":483,"@":860,"[":270,"\\":374,"]":270,"^":428,"_":500,"`":214,"{":272,"|":188,"}":272,"~":477," ":212,"á":614,"é":521,"í":304,"ó":576,"ú":634,"Á":736,"É":609,"Í":282,"Ó":776,"Ú":716,"’":182,"‘":182,"“":358,"”":358,"…":549,"£":594,"€":602,"°":248,"×":488},"bree":{"0":535,"1":454,"2":513,"3":522,"4":536,"5":507,"6":534,"7":475,"8":535,"9":535,"a":567,"b":556,"c":471,"d":568,"e":484,"f":370,"g":544,"h":600,"i":296,"j":283,"k":556,"l":298,"m":866,"n":600,"o":528,"p":568,"q":551,"r":462,"s":451,"t":377,"u":591,"v":558,"w":795,"x":534,"y":573,"z":483,"A":662,"B":602,"C":602,"D":665,"E":549,"F":543,"G":641,"H":712,"I":307,"J":474,"K":622,"L":537,"M":834,"N":705,"O":664,"P":590,"Q":664,"R":626,"S":522,"T":553,"U":659,"V":654,"W":885,"X":621,"Y":570,"Z":533,"!":277,"\"":349,"#":534,"$":535,"%":801,"&":714,"'":205,"(":331,")":331,"*":452,"+":535,",":241,"-":322,".":226,"/":428,":":226,";":241,"<":535,"=":535,">":535,"?":433,"@":953,"[":325,"\\":440,"]":325,"^":553,"_":500,"`":500,"{":340,"|":274,"}":340,"~":598," ":200,"á":567,"é":484,"í":296,"ó":528,"ú":591,"Á":662,"É":549,"Í":307,"Ó":664,"Ú":659,"’":212,"‘":220,"“":386,"”":378,"…":727,"£":552,"€":561,"°":298,"×":535}};
+      const wide = (s, f) => { let n = 0; for (const ch of s) n += SW[f][ch] || 520; return n / 1000; };
+      const curly = (s) => s.replace(/(^|[\s(\[])"/g, "$1\u201C").replace(/"/g, "\u201D").replace(/(^|[\s(\[])'/g, "$1\u2018").replace(/'/g, "\u2019");
+      const $ = (id) => document.getElementById(id);
+      const text = (id) => { const e = $(id); e.textContent = curly(e.textContent.trim()); return e.textContent; };
+      // Breaks a run of words into n lines of near equal length.
+      function split(words, n, f) {
+        const m = words.length; if (n >= m) return words.slice();
+        const best = Array.from({ length: n + 1 }, () => Array(m + 1).fill(null)); best[0][0] = [0, []];
+        for (let k = 1; k <= n; k++) for (let j = 1; j <= m; j++) for (let i = k - 1; i < j; i++) {
+          if (!best[k - 1][i]) continue;
+          const t = words.slice(i, j).join(" "), w = Math.max(best[k - 1][i][0], wide(t, f));
+          if (!best[k][j] || w < best[k][j][0]) best[k][j] = [w, best[k - 1][i][1].concat(t)];
+        }
+        return best[n][m][1];
+      }
+      const sizeOf = (lines, o) => Math.min(o.max, o.box / Math.max(...lines.map((l) => wide(l, o.font))));
+      function setLines(id, lines, o) {
+        const el = $(id), size = Math.floor(sizeOf(lines, o));
+        el.style.fontSize = size + "px"; el.innerHTML = "";
+        for (const t of lines) { const s = document.createElement("span"); s.className = "ln"; s.textContent = t; el.appendChild(s); }
+        return size;
+      }
+      // One run of text, on as few lines as keep it big. o = { font, box: width, max: biggest size, lines: most lines, gain }
+      function fit(id, o) {
+        const words = text(id).split(/\s+/); let pick = null;
+        for (let n = 1; n <= Math.min(o.lines, words.length); n++) {
+          const L = split(words, n, o.font), s = sizeOf(L, o);
+          if (!pick || s > pick.s * (o.gain || 1.15)) pick = { L, s };
+        }
+        return setLines(id, pick.L, o);
+      }
+      // The number and line at the foot, like 2/7 on a carousel. Left out unless the graphic is told how many there are.
+      function foot(tl, number, of, at) {
+        const n = parseInt(number, 10), m = parseInt(of, 10), el = $("foot");
+        if (!n || !m) { el.style.display = "none"; return false; }
+        el.querySelector(".count").innerHTML = `${n}<i>/${m}</i>`;
+        tl.fromTo("#foot .line b", { scaleX: (n - 1) / m }, { scaleX: n / m, duration: 0.5, ease: "power2.inOut" }, at);
+        return true;
+      }
+
+      const LINES = {{LINES_JSON}};
+      LINES.forEach((l, i) => {
+        const d = document.createElement("div"); d.className = "cap bree"; d.id = "c" + i;
+        const s = document.createElement("span"); s.textContent = curly(l.text); d.appendChild(s); $("caps").appendChild(d);
+      });
+      const tl = gsap.timeline({ paused: true });
+      LINES.forEach((l, i) => {
+        const next = LINES[i + 1], end = Math.min(l.end || 1e9, next ? next.t : {{DURATION}});
+        tl.set("#c" + i, { opacity: 1 }, l.t).set("#c" + i, { opacity: 0 }, end);
+      });
+      tl.set({}, {}, {{DURATION}});
+      window.__timelines["captions"] = tl;
+    </script>
+  </body>
+</html>

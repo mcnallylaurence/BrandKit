@@ -1,0 +1,72 @@
+{
+ "note": "One HTML file per graphic. \"letters\" is the most to use, spaces included. Shorter is better, and makes the type bigger. Every graphic also takes \"paper\": cream, green or pink, unless it says otherwise.",
+ "seconds": "How long to leave it up. Each graphic needs about 0.4 seconds to arrive and 0.3 to leave.",
+ "graphics": {
+  "hook": {
+   "file": "video/templates/hook.html", "name": "Title", "size": [1080, 1920], "paper": "pink", "seconds": 2.9,
+   "fields": {
+    "line1": { "letters": 24, "put": "First line of the title" },
+    "line2": { "letters": 24, "put": "Second line", "optional": true },
+    "line3": { "letters": 24, "put": "Third line. In (brackets) it is set small underneath", "optional": true },
+    "series": { "letters": 40, "put": "The series name, like Irish weddings, explained. Only with a one or two line title", "optional": true }
+   }
+  },
+  "checklist": {
+   "file": "video/templates/checklist.html", "name": "Building list", "size": [1080, 1920], "paper": "cream, with the current line on green. Does not change", "seconds": "From the first point to the end of the last",
+   "fields": { "items": { "count": "3 to 6", "letters": 36, "put": "[seconds, \"the line\"]. Seconds count from when the list appears" } }
+  },
+  "callout": {
+   "file": "video/templates/callout.html", "name": "Callout", "size": [1080, 1920], "paper": "cream", "seconds": 3,
+   "fields": { "title": { "letters": 44, "put": "One short note" }, "sub": { "letters": 42, "put": "One line under it", "optional": true } }
+  },
+  "loc": {
+   "file": "video/templates/loc.html", "name": "Place name", "size": [1080, 1920], "paper": "green", "seconds": 3,
+   "fields": { "place": { "letters": 36, "put": "Venue, town or county" } }
+  },
+  "versus": {
+   "file": "video/templates/versus.html", "name": "Side by side", "size": [1080, 1920], "paper": "Home on cream, Ireland on green. Does not change", "seconds": 5,
+   "fields": {
+    "left_label": { "letters": 16, "put": "Back home" }, "left_text": { "letters": 32, "put": "How it is at home" },
+    "right_label": { "letters": 16, "put": "Ireland" }, "right_text": { "letters": 32, "put": "How it is in Ireland" }
+   }
+  },
+  "poll": {
+   "file": "video/templates/poll.html", "name": "Question", "size": [1080, 1920], "paper": "Question on cream, answers on pink and green. Does not change", "seconds": 4,
+   "fields": {
+    "question": { "letters": 44, "put": "An easy question" }, "cta": { "letters": 40, "put": "Tell me in the comments", "optional": true },
+    "opt1": { "letters": 12, "put": "First answer" }, "opt2": { "letters": 12, "put": "Second answer" }
+   }
+  },
+  "translation": {
+   "file": "video/templates/translation.html", "name": "Translation", "size": [1080, 1920], "paper": "cream", "seconds": 4,
+   "fields": { "body": { "letters": 130, "put": "What was just said, in English" } }
+  },
+  "chapter": {
+   "file": "video/templates/chapter.html", "name": "Chapter change", "size": [1080, 1920], "paper": "pink", "seconds": 2,
+   "fields": {
+    "title": { "letters": 45, "put": "The chapter" }, "number": { "letters": 2, "put": "2", "optional": true },
+    "of": { "letters": 2, "put": "How many chapters there are. Moves the number to the foot, like 2/5", "optional": true }
+   }
+  },
+  "signoff": {
+   "file": "video/templates/signoff.html", "name": "End card", "size": [1080, 1920], "paper": "green. Does not change", "seconds": 3.5,
+   "fields": { "title": { "letters": 45, "put": "One easy question" }, "sub": { "letters": 70, "put": "What to do next", "optional": true } },
+   "keep": ["ladybirdeverafter.com", "The Ireland wedding specialists for American couples."]
+  },
+  "captions": {
+   "file": "video/templates/captions.html", "name": "Captions", "size": [1080, 1920], "paper": "None", "seconds": "The whole video",
+   "fields": { "lines": { "letters": 16, "put": "[start, end, \"the words\"]" } }
+  },
+  "yt_chapter": {
+   "file": "video/templates/yt_chapter.html", "name": "YouTube chapter", "size": [3840, 2160], "paper": "pink, with the number on green", "seconds": 3.8,
+   "fields": { "title": { "letters": 60, "put": "The chapter" }, "number": { "letters": 2, "put": "2", "optional": true } }
+  },
+  "yt_chapter_side": {
+   "file": "video/templates/yt_chapter_side.html", "name": "YouTube chapter, big version", "size": [3840, 2160], "paper": "pink, with a green edge", "seconds": 4,
+   "fields": {
+    "title": { "letters": 55, "put": "The chapter" }, "number": { "letters": 2, "put": "2", "optional": true },
+    "of": { "letters": 2, "put": "How many chapters there are. Moves the number to the foot, like 2/7", "optional": true }
+   }
+  }
+ }
+}

@@ -116,6 +116,30 @@
     },
     "format": "One self-contained HTML file per carousel. Fonts, colors and paper are built in. Edit the HTML, never a picture of it."
   },
+  "video": {
+    "guide": "video/README.md",
+    "fields": "video/fields.json",
+    "make": "python3 video/make.py hook line1=\"...\" line2=\"...\" -o title.mov",
+    "templates": "video/templates",
+    "headlineFont": [
+      "hook",
+      "loc",
+      "versus",
+      "poll",
+      "chapter",
+      "signoff",
+      "yt_chapter",
+      "yt_chapter_side"
+    ],
+    "headingFont": [
+      "checklist",
+      "callout",
+      "translation",
+      "captions"
+    ],
+    "list": "Every number shows from the start. Each line is filled in as it is said.",
+    "format": "See-through video to lay over footage. Change the words, never the design."
+  },
   "never": [
     "fabric backgrounds",
     "squiggles",
